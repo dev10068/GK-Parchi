@@ -1,7 +1,11 @@
 {
-  "latest_date": "12-12-2026",
-  "latest_file": "Current_Affairs_12-12-2026.md",
+  "latest_date": "13-12-2026",
+  "latest_file": "Current_Affairs_13-12-2026.md",
   "archive": [
+    {
+      "date": "13-12-2026",
+      "file": "Current_Affairs_13-12-2026.md"
+    },
     {
       "date": "12-12-2026",
       "file": "Current_Affairs_12-12-2026.md"
@@ -117,10 +121,6 @@
     {
       "date": "12-11-2026",
       "file": "Current_Affairs_12-11-2026.md"
-    },
-    {
-      "date": "11-11-2026",
-      "file": "Current_Affairs_11-11-2026.md"
     }
   ],
   "headline_count": 25
